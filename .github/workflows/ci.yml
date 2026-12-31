@@ -24,7 +24,7 @@ jobs:
         with:
           go-version: stable
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14
           # Build from source so the linter understands the installed Go version.
